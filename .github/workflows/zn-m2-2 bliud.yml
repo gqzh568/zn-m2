@@ -13,9 +13,10 @@
 name: zn-m2-2 build
 
 on:
-     
+  schedule:
+    - cron: '0 7 * * *'
   workflow_dispatch:
-
+  
 defaults:
   run:
     shell: bash -euo pipefail {0}
